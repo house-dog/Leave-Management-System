@@ -12,3 +12,7 @@
 | <img src="https://github.com/user-attachments/assets/46e429c1-6f1d-4b0c-9cc0-26fdb89df1b1" width="250"> | <img src="https://github.com/user-attachments/assets/8b08227d-2360-4272-b34d-574ba9d96feb" width="250"> |
 | **画面3** |
 | <img src="https://github.com/user-attachments/assets/cac1c8cd-b93a-4551-b9f7-2da4018201c7" width="250">
+
+<img src="https://github.com/user-attachments/assets/46e429c1-6f1d-4b0c-9cc0-26fdb89df1b1" style="width: 100%; max-width: 500px; border-radius: 8px;">
+<img src="https://github.com/user-attachments/assets/8b08227d-2360-4272-b34d-574ba9d96feb" style="width: 100%; max-width: 500px; border-radius: 8px;">
+<img src="https://github.com/user-attachments/assets/cac1c8cd-b93a-4551-b9f7-2da4018201c7" style="width: 100%; max-width: 500px; border-radius: 8px;">
